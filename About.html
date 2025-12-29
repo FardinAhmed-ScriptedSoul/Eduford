@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Eduford University</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/eduford_img/logo.png" alt=""></a>
+            <div class="nav-link" id="nav-link">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>About Us</h1>
+    </section>
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>We are the world's largest university</h1>
+                <p>Founded in 1905, our university has been at the forefront of education and innovation for over a century. We have grown from a small college with just 100 students to become one of the largest and most prestigious universities in the world, serving over 100,000 students from more than 150 countries.</p>
+                <p>Our commitment to excellence in teaching, research, and community engagement has earned us international recognition. We offer programs across all major disciplines, from arts and humanities to cutting-edge technology and sciences. Our faculty includes Nobel laureates, industry leaders, and world-renowned researchers who are dedicated to nurturing the next generation of global leaders.</p>
+                <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+            </div>
+            <div class="about-col">
+                <img src="eduford_img/eduford_img/about.jpg">
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Our university offers a global platform for excellence, fostering an environment where innovation meets tradition.<br> Join us to shape your future with world-class education.</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o"></i> by Eduford University</p>
+    </section>
+
+    <script>
+        var navlink = document.getElementById("nav-link")
+        function showMenu(){
+            navlink.style.right = "0";
+        }
+        function hideMenu(){
+            navlink.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

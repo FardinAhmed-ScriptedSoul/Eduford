@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Eduford University</title>
+    <link rel="stylesheet" href="blog.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/eduford_img/logo.png" alt=""></a>
+            <div class="nav-link" id="nav-link">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certificate & Online Programs</h1>
+    </section>
+
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="eduford_img/eduford_img/certificate.jpg">
+                <h2>Our Certificate & Online Programs For 2025</h2>
+                <p>In response to the evolving needs of modern learners, we are proud to introduce our comprehensive range of certificate and online programs for 2025. These programs are designed to provide flexible learning opportunities for working professionals, international students, and anyone seeking to advance their career or explore new fields of study.</p>
+                
+                <p>Our online platform offers the same high-quality education as our on-campus programs, with interactive lectures, virtual labs, and collaborative projects. Students can learn at their own pace while benefiting from the expertise of our world-renowned faculty and the support of our dedicated student services team.</p>
+
+                <p>Certificate programs are available in high-demand fields such as data science, digital marketing, project management, cybersecurity, and sustainable business practices. These focused programs can be completed in as little as 6-12 months and provide valuable credentials recognized by employers worldwide.</p>
+
+                <br>
+                <p>Key features of our online and certificate programs include:</p>
+                <ul>
+                    <li>Flexible scheduling with live and recorded sessions</li>
+                    <li>Interactive virtual classrooms and discussion forums</li>
+                    <li>Access to extensive digital library resources</li>
+                    <li>Career counseling and job placement assistance</li>
+                    <li>Networking opportunities with global alumni</li>
+                    <li>Affordable tuition with multiple payment options</li>
+                </ul>
+
+                <div class="comment-box">
+                    <h3>Leave a comment</h3>
+                    <form class="comment-form">
+                        <input type="text" placeholder="Enter Name">
+                        <input type="email" placeholder="Enter Email">
+                        <textarea rows="5" placeholder="Your comment"></textarea>
+                        <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business Analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>15</span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span>34</span>
+                </div>
+                <div>
+                    <span>Digital Marketing</span>
+                    <span>42</span>
+                </div>
+                <div>
+                    <span>Project Management</span>
+                    <span>22</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Our university offers a global platform for excellence, fostering an environment where innovation meets tradition.<br> Join us to shape your future with world-class education.</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o"></i> by Eduford University</p>
+    </section>
+
+    <script>
+        var navlink = document.getElementById("nav-link")
+        function showMenu(){
+            navlink.style.right = "0";
+        }
+        function hideMenu(){
+            navlink.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

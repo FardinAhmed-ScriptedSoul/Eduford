@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Eduford University</title>
+    <link rel="stylesheet" href="course.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="eduford_img/eduford_img/logo.png" alt=""></a>
+            <div class="nav-link" id="nav-link">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+    </section>
+
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Explore our comprehensive range of programs designed to shape future leaders and innovators.</p>
+        
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Our intermediate programs bridge the gap between foundational learning and advanced study. Students develop critical thinking skills while exploring their chosen fields in greater depth. These programs prepare students for both higher education and professional careers.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Our undergraduate degree programs offer comprehensive education across multiple disciplines. With a focus on both theoretical knowledge and practical application, students gain the expertise needed to excel in their chosen careers and make meaningful contributions to society.</p>
+            </div>
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>Advanced programs for those seeking specialized expertise and research opportunities. Our postgraduate courses emphasize innovation, independent research, and leadership development, preparing graduates for influential roles in academia, industry, and public service.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Engineering</h3>
+                <p>Cutting-edge engineering programs covering civil, mechanical, electrical, computer science, and more. Our state-of-the-art laboratories and industry partnerships provide hands-on experience with the latest technologies and methodologies.</p>
+            </div>
+            <div class="course-col">
+                <h3>Business</h3>
+                <p>Comprehensive business education including MBA, finance, marketing, and entrepreneurship. Learn from industry experts and gain practical experience through internships, case studies, and real-world business projects.</p>
+            </div>
+            <div class="course-col">
+                <h3>Medical Sciences</h3>
+                <p>World-class medical and healthcare programs with access to leading research facilities and teaching hospitals. Our programs combine rigorous academic training with clinical experience to produce skilled healthcare professionals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>World-class infrastructure designed to provide the best learning environment for our students.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="eduford_img/eduford_img/library.png">
+                <h3>World Class Library</h3>
+                <p>Our library houses over 500,000 books, journals, and digital resources, providing students with access to comprehensive academic materials.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="eduford_img/eduford_img/basketball.png">
+                <h3>Largest Play Ground</h3>
+                <p>State-of-the-art sports facilities including basketball courts, football fields, and Olympic-sized swimming pools for student recreation.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="eduford_img/eduford_img/cafeteria.png">
+                <h3>Tasty and Healthy Food</h3>
+                <p>Multiple dining options offering nutritious meals prepared by professional chefs, catering to diverse dietary preferences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Our university offers a global platform for excellence, fostering an environment where innovation meets tradition.<br> Join us to shape your future with world-class education.</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa fa-heart-o"></i> by Eduford University</p>
+    </section>
+
+    <script>
+        var navlink = document.getElementById("nav-link")
+        function showMenu(){
+            navlink.style.right = "0";
+        }
+        function hideMenu(){
+            navlink.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
